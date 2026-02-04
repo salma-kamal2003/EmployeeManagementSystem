@@ -1,0 +1,113 @@
+﻿@model EmployeeDetailsDto
+
+@{
+    ViewData["Title"] = "Employee Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-10">
+        <div class="card shadow-sm">
+            <div class="card-header bg-info text-white">
+                <h4 class="mb-0">Employee Details</h4>
+            </div>
+            <div class="card-body">
+                <!-- صورة الموظف -->
+                <div class="text-center mb-4">
+                    <img src="~/files/images/@(Model.Image ?? "pexels-nkhajotia-1516680")"
+                         class="img-fluid rounded-2 shadow-sm" style="max-width:200px;" alt="Employee Image" />
+                </div>
+
+                <!-- Tabs -->
+                <ul class="nav nav-tabs" id="employeeTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <a class="nav-link active" id="general-tab" data-bs-toggle="tab" href="#general" role="tab" aria-selected="true">General</a>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <a class="nav-link" id="administration-tab" data-bs-toggle="tab" href="#administration" role="tab" aria-selected="false">Administration</a>
+                    </li>
+                </ul>
+
+                <div class="tab-content border border-top-0 p-4" id="myTabContent">
+                    <!-- General Tab -->
+                    <div class="tab-pane fade show active" id="general" role="tabpanel" aria-labelledby="general-tab">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Name</label>
+                                <p class="form-control-plaintext">@Model.Name</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Email</label>
+                                <p class="form-control-plaintext">@Model.Email</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Address</label>
+                                <p class="form-control-plaintext">@Model.Address</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Age</label>
+                                <p class="form-control-plaintext">@Model.Age</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Salary</label>
+                                <p class="form-control-plaintext">@Model.Salary</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Phone Number</label>
+                                <p class="form-control-plaintext">@Model.PhoneNumber</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Employee Type</label>
+                                <p class="form-control-plaintext">@Model.EmployeeType</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Gender</label>
+                                <p class="form-control-plaintext">@Model.Gender</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Hiring Date</label>
+                                <p class="form-control-plaintext">@Model.HiringDate.ToString("yyyy-MM-dd")</p>
+                            </div>
+                            <div class="col-md-12 mb-3">
+                                <label class="fw-bold">Active</label>
+                                <p class="form-control-plaintext">@(Model.IsActive ? "Yes" : "No")</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Administration Tab -->
+                    <div class="tab-pane fade" id="administration" role="tabpanel" aria-labelledby="administration-tab">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Created By</label>
+                                <p class="form-control-plaintext">@Model.CreatedBy</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Created On</label>
+                                <p class="form-control-plaintext">@Model.CreatedOn</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Last Modified By</label>
+                                <p class="form-control-plaintext">@Model.LastModifiedBy</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="fw-bold">Last Modified On</label>
+                                <p class="form-control-plaintext">@Model.LastModifiedOn</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="mt-4 text-center">
+                    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-success me-2">
+                        <i class="fas fa-edit"></i> Edit
+                    </a>
+                    <a asp-action="Index" class="btn btn-outline-secondary">
+                        Back To List
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

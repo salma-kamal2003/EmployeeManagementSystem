@@ -1,0 +1,578 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.bll\\commons\\services\\emailsettings\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|solutionrelative:demo.bll\\commons\\services\\emailsettings\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\account\\forgetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\account\\forgetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\account\\checkyourinboxl.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\account\\checkyourinboxl.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\viewmodels\\identity\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\viewmodels\\identity\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\viewmodels\\identity\\forgetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\viewmodels\\identity\\forgetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.bll\\commons\\services\\emailsettings\\iemailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|solutionrelative:demo.bll\\commons\\services\\emailsettings\\iemailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\controllers\\employeecontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\controllers\\employeecontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.bll\\dtos\\employee\\createdemploteedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|solutionrelative:demo.bll\\dtos\\employee\\createdemploteedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.bll\\dtos\\employee\\updatedemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|solutionrelative:demo.bll\\dtos\\employee\\updatedemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.bll\\commons\\services\\attachments\\attachmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|solutionrelative:demo.bll\\commons\\services\\attachments\\attachmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.bll\\commons\\services\\attachments\\iattachmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|solutionrelative:demo.bll\\commons\\services\\attachments\\iattachmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}|Demo.DAL\\Demo.DAL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.dal\\peresistance\\repostires\\employees\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}|Demo.DAL\\Demo.DAL.csproj|solutionrelative:demo.dal\\peresistance\\repostires\\employees\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}|Demo.DAL\\Demo.DAL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.dal\\peresistance\\repostires\\employees\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}|Demo.DAL\\Demo.DAL.csproj|solutionrelative:demo.dal\\peresistance\\repostires\\employees\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}|Demo.DAL\\Demo.DAL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.dal\\entities\\employees\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}|Demo.DAL\\Demo.DAL.csproj|solutionrelative:demo.dal\\entities\\employees\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.bll\\services\\employees\\employeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}|Demo.BLL\\Demo.BLL.csproj|solutionrelative:demo.bll\\services\\employees\\employeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}|Demo.DAL\\Demo.DAL.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.dal\\peresistance\\data\\configration\\employees\\employeeconfigrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}|Demo.DAL\\Demo.DAL.csproj|solutionrelative:demo.dal\\peresistance\\data\\configration\\employees\\employeeconfigrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\shared\\_buttonviews.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\shared\\_buttonviews.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\employee\\partials\\createediteemployeeprtial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\employee\\partials\\createediteemployeeprtial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\department\\partials\\createeditedepartmentpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\department\\partials\\createeditedepartmentpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|c:\\users\\power\\onedrive\\desktop\\project\\mvc\\mvcapp\\demo.pl\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}|Demo.Pl\\Demo.Pl.csproj|solutionrelative:demo.pl\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 111,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ForgetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Account\\ForgetPassword.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Account\\ForgetPassword.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Account\\ForgetPassword.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Account\\ForgetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T22:48:55.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckYourInboxl.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Account\\CheckYourInboxl.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Account\\CheckYourInboxl.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Account\\CheckYourInboxl.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Account\\CheckYourInboxl.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T22:48:45.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T22:48:29.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResetPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\ViewModels\\Identity\\ResetPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "Demo.Pl\\ViewModels\\Identity\\ResetPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\ViewModels\\Identity\\ResetPasswordViewModel.cs",
+              "RelativeToolTip": "Demo.Pl\\ViewModels\\Identity\\ResetPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T22:47:32.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ForgetPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\ViewModels\\Identity\\ForgetPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "Demo.Pl\\ViewModels\\Identity\\ForgetPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\ViewModels\\Identity\\ForgetPasswordViewModel.cs",
+              "RelativeToolTip": "Demo.Pl\\ViewModels\\Identity\\ForgetPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T22:47:16.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Commons\\Services\\EmailSettings\\IEmailSettings.cs",
+              "RelativeDocumentMoniker": "Demo.BLL\\Commons\\Services\\EmailSettings\\IEmailSettings.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Commons\\Services\\EmailSettings\\IEmailSettings.cs",
+              "RelativeToolTip": "Demo.BLL\\Commons\\Services\\EmailSettings\\IEmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T22:46:09.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Commons\\Services\\EmailSettings\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "Demo.BLL\\Commons\\Services\\EmailSettings\\EmailSettings.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Commons\\Services\\EmailSettings\\EmailSettings.cs",
+              "RelativeToolTip": "Demo.BLL\\Commons\\Services\\EmailSettings\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T22:45:48.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAttachmentServices.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Commons\\Services\\Attachments\\IAttachmentServices.cs",
+              "RelativeDocumentMoniker": "Demo.BLL\\Commons\\Services\\Attachments\\IAttachmentServices.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Commons\\Services\\Attachments\\IAttachmentServices.cs",
+              "RelativeToolTip": "Demo.BLL\\Commons\\Services\\Attachments\\IAttachmentServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T21:58:01.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AttachmentServices.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Commons\\Services\\Attachments\\AttachmentServices.cs",
+              "RelativeDocumentMoniker": "Demo.BLL\\Commons\\Services\\Attachments\\AttachmentServices.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Commons\\Services\\Attachments\\AttachmentServices.cs",
+              "RelativeToolTip": "Demo.BLL\\Commons\\Services\\Attachments\\AttachmentServices.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T21:57:48.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Program.cs",
+              "RelativeDocumentMoniker": "Demo.Pl\\Program.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Program.cs",
+              "RelativeToolTip": "Demo.Pl\\Program.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAA4wFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T21:46:44.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdatedEmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Dtos\\Employee\\UpdatedEmployeeDto.cs",
+              "RelativeDocumentMoniker": "Demo.BLL\\Dtos\\Employee\\UpdatedEmployeeDto.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Dtos\\Employee\\UpdatedEmployeeDto.cs",
+              "RelativeToolTip": "Demo.BLL\\Dtos\\Employee\\UpdatedEmployeeDto.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA1wDAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T21:24:23.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreatedEmploteeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Dtos\\Employee\\CreatedEmploteeDto.cs",
+              "RelativeDocumentMoniker": "Demo.BLL\\Dtos\\Employee\\CreatedEmploteeDto.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Dtos\\Employee\\CreatedEmploteeDto.cs",
+              "RelativeToolTip": "Demo.BLL\\Dtos\\Employee\\CreatedEmploteeDto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA0wC0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T20:44:37.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.DAL\\Entities\\Employees\\Employee.cs",
+              "RelativeDocumentMoniker": "Demo.DAL\\Entities\\Employees\\Employee.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.DAL\\Entities\\Employees\\Employee.cs",
+              "RelativeToolTip": "Demo.DAL\\Entities\\Employees\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T20:43:57.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeeServices.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Services\\Employees\\EmployeeServices.cs",
+              "RelativeDocumentMoniker": "Demo.BLL\\Services\\Employees\\EmployeeServices.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.BLL\\Services\\Employees\\EmployeeServices.cs",
+              "RelativeToolTip": "Demo.BLL\\Services\\Employees\\EmployeeServices.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T20:43:29.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeControler.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Controllers\\EmployeeControler.cs",
+              "RelativeDocumentMoniker": "Demo.Pl\\Controllers\\EmployeeControler.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Controllers\\EmployeeControler.cs",
+              "RelativeToolTip": "Demo.Pl\\Controllers\\EmployeeControler.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAYwGIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T20:42:49.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.DAL\\Peresistance\\Repostires\\Employees\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Demo.DAL\\Peresistance\\Repostires\\Employees\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.DAL\\Peresistance\\Repostires\\Employees\\IEmployeeRepository.cs",
+              "RelativeToolTip": "Demo.DAL\\Peresistance\\Repostires\\Employees\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T20:42:38.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.DAL\\Peresistance\\Repostires\\Employees\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Demo.DAL\\Peresistance\\Repostires\\Employees\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.DAL\\Peresistance\\Repostires\\Employees\\EmployeeRepository.cs",
+              "RelativeToolTip": "Demo.DAL\\Peresistance\\Repostires\\Employees\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T20:42:36.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeeConfigrations.cs",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.DAL\\Peresistance\\Data\\Configration\\Employees\\EmployeeConfigrations.cs",
+              "RelativeDocumentMoniker": "Demo.DAL\\Peresistance\\Data\\Configration\\Employees\\EmployeeConfigrations.cs",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.DAL\\Peresistance\\Data\\Configration\\Employees\\EmployeeConfigrations.cs",
+              "RelativeToolTip": "Demo.DAL\\Peresistance\\Data\\Configration\\Employees\\EmployeeConfigrations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T20:42:15.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T16:53:58.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateEditeEmployeePrtial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Partials\\CreateEditeEmployeePrtial.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Employee\\Partials\\CreateEditeEmployeePrtial.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Partials\\CreateEditeEmployeePrtial.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Employee\\Partials\\CreateEditeEmployeePrtial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:27:41.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAA3wIgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:23:54.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAA3wFcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:21:31.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAA3wHAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:18:12.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAAA4wHYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:17:48.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAA4wDMAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:17:33.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ButtonViews.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Shared\\_ButtonViews.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Shared\\_ButtonViews.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Shared\\_ButtonViews.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Shared\\_ButtonViews.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:13:00.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CreateEditeDepartmentPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Partials\\CreateEditeDepartmentPartial.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Department\\Partials\\CreateEditeDepartmentPartial.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Partials\\CreateEditeDepartmentPartial.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Department\\Partials\\CreateEditeDepartmentPartial.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAA3wEgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:05:52.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Department\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:05:27.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:04:58.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Details.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Department\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Details.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Department\\Details.cshtml",
+              "ViewState": "AgIAAGQAAAAAAAAAAAA3wJAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:04:49.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Department\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Delete.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Department\\Delete.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAA3wFMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:04:41.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Create.cshtml",
+              "RelativeDocumentMoniker": "Demo.Pl\\Views\\Department\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Power\\OneDrive\\Desktop\\project\\mvc\\MVCApp\\Demo.Pl\\Views\\Department\\Create.cshtml",
+              "RelativeToolTip": "Demo.Pl\\Views\\Department\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T14:04:34.177Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

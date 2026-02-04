@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo.Pl", "Demo.Pl\Demo.Pl.csproj", "{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo.DAL", "Demo.DAL\Demo.DAL.csproj", "{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo.BLL", "Demo.BLL\Demo.BLL.csproj", "{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8CC2B15-C6DF-4186-8E15-71B591ABAB6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE8FAA59-2FC0-40C5-B4E5-0E4C458453F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BA4C837-A6D3-454F-B7DA-306B567E4FF0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0789A170-B05B-4764-ACE8-E1C1FD010C5C}
+	EndGlobalSection
+EndGlobal

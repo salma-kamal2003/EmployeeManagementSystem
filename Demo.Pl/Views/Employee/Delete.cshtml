@@ -1,0 +1,88 @@
+﻿@model EmployeeDetailsDto
+
+@{
+    ViewData["Title"] = "Confirm Delete";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-9">
+        <div class="card shadow border-0">
+            <div class="card-header bg-danger text-white py-3">
+                <h4 class="mb-0"><i class="fas fa-exclamation-circle me-2"></i> Confirm Employee Deletion</h4>
+            </div>
+            <div class="card-body p-4">
+                <p class="text-muted mb-4">Review the employee details below before confirming the deletion.</p>
+
+                <ul class="nav nav-pills mb-3 border-bottom pb-2" id="deleteTabs" role="tablist">
+                    <li class="nav-item">
+                        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#general-info" type="button">
+                            <i class="fas fa-user me-1"></i> General Information
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#admin-info" type="button">
+                            <i class="fas fa-user-shield me-1"></i> System Logs
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content bg-light p-4 rounded border">
+                    <div class="tab-pane fade show active" id="general-info">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 text-center mb-3">
+                                <img src="~/files/images/@(Model.Image ?? "default-user.png")"
+                                     class="img-fluid rounded shadow-sm border" style="max-height: 180px;" />
+                            </div>
+                            <div class="col-md-9">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="text-secondary small d-block">Full Name</label>
+                                        <span class="fw-bold">@Model.Name</span>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="text-secondary small d-block">Email Address</label>
+                                        <span class="fw-bold">@Model.Email</span>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="text-secondary small d-block">Salary</label>
+                                        <span class="text-success fw-bold">@Model.Salary</span>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="text-secondary small d-block">Hiring Date</label>
+                                        <span class="fw-bold">@Model.HiringDate.ToShortDateString()</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="admin-info">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="text-secondary small d-block">Created By</label>
+                                <span>@Model.CreatedBy</span>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="text-secondary small d-block">Created On</label>
+                                <span>@Model.CreatedOn</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 d-flex justify-content-center gap-3">
+                    <form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn btn-danger btn-lg px-5 shadow-sm">
+                            <i class="fas fa-trash-alt me-2"></i> Confirm Permanent Delete
+                        </button>
+                    </form>
+                    <a asp-action="Index" class="btn btn-outline-secondary btn-lg px-5">
+                        Cancel & Return
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

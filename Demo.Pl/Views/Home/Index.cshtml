@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="text-center mt-5">
+    <!-- العنوان الرئيسي -->
+    <h1 class="display-3 fw-bold text-info mb-3">
+        Welcome to Demo.Pl
+    </h1>
+
+    <!-- سطر فرعي -->
+    <p class="lead text-light mb-4">
+        Build modern and powerful web applications with ASP.NET Core
+    </p>
+
+    <!-- زرار CTA -->
+    <a href="https://learn.microsoft.com/aspnet/core" target="_blank" class="btn btn-lg btn-info shadow">
+        <i class="fas fa-book-open"></i> Learn ASP.NET Core
+    </a>
+</div>
+
+<hr class="my-5 border-info" />
+
+<!-- Cards Section -->
+<div class="row text-center">
+    <div class="col-md-4 mb-4">
+        <div class="card bg-dark text-light shadow h-100 border border-info">
+            <div class="card-body">
+                <i class="fas fa-users fa-3x text-info mb-3"></i>
+                <h5 class="card-title fw-bold">Employees</h5>
+                <p class="card-text">Manage your employees efficiently.</p>
+                <a asp-controller="Employee" asp-action="Index" class="btn btn-info">Go to Employees</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card bg-dark text-light shadow h-100 border border-success">
+            <div class="card-body">
+                <i class="fas fa-building fa-3x text-success mb-3"></i>
+                <h5 class="card-title fw-bold">Departments</h5>
+                <p class="card-text">Organize and track your departments.</p>
+                <a asp-controller="Department" asp-action="Index" class="btn btn-success">Go to Departments</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card bg-dark text-light shadow h-100 border border-danger">
+            <div class="card-body">
+                <i class="fas fa-user-shield fa-3x text-danger mb-3"></i>
+                <h5 class="card-title fw-bold">Account</h5>
+                <p class="card-text">Register or log in to your account.</p>
+                <a asp-controller="Account" asp-action="Register" class="btn btn-danger">Create Account</a>
+            </div>
+        </div>
+    </div>
+</div>

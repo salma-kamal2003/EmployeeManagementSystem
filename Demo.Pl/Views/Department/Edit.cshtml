@@ -1,0 +1,25 @@
+﻿@model DepartmentViewModel
+
+@{
+    ViewData["Title"] = "Edit Department";
+    ViewBag.Action = "Edit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-8">
+        <div class="card shadow-sm">
+            <div class="card-header bg-success text-white">
+                <h4 class="mb-0">Update Department</h4>
+            </div>
+            <div class="card-body">
+                <!-- استدعاء الـPartial الخاص بالفورم -->
+                <partial name="Partials/CreateEditeDepartmentPartial" />
+            </div>
+        </div>
+    </div>
+</div>
+
+@section ValidationScripts {
+    <partial name="_ValidationScriptsPartial" />
+}
